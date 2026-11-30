@@ -1,0 +1,105 @@
+{
+  "org": {
+    "id": "appz4fun",
+    "name": "Appz4Fun",
+    "metal": "Rust",
+    "light": "#a8400f", "dark": "#f08c5a",
+    "tagline": "Open-source tools for Usenet, Kodi and home media, mostly in Rust.",
+    "glyph": "<path d='M36.5 17 19.5 38.5h25M36.5 17v30' fill='none' stroke='{fg}' stroke-width='5.5' stroke-linecap='round' stroke-linejoin='round'/>"
+  },
+  "products": [
+    {
+      "id": "rustyget", "name": "RustyGet", "flagship": true, "metal": "Rust",
+      "light": "#a8400f", "dark": "#f08c5a",
+      "eyebrow": "Usenet downloader · Rust",
+      "tagline": "Every copy of a release, working as one download.",
+      "facts": ["Duplicate fleets", "Live par2 repair", "Sonarr · Radarr · Kodi"],
+      "cta": "Docs", "href": "https://rustyget.xbmc4lyfe.com/",
+      "repo": "Appz4Fun/RustyGet", "lang": "Rust",
+      "glyph": "<path d='M32 17v20m-9-9 9 9 9-9M21.5 45h21' fill='none' stroke='{fg}' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/>"
+    },
+    {
+      "id": "kodi-repo", "name": "Appz4Fun Kodi Repo", "flagship": true, "metal": "Cobalt",
+      "light": "#2b55b0", "dark": "#8fb2f5",
+      "eyebrow": "Kodi add-on repository",
+      "tagline": "Install one zip and every add-on keeps itself updated.",
+      "facts": ["Stable + beta channels", "Kodi 21 Omega", "Built from Releases"],
+      "cta": "Install", "href": "https://appz4fun.github.io/Appz4Fun-Kodi-Repo/",
+      "repo": "Appz4Fun/Appz4Fun-Kodi-Repo", "lang": "Python",
+      "glyph": "<path d='M19 25.5 32 19l13 6.5v14L32 46l-13-6.5Zm0 0L32 32l13-6.5M32 32v14' fill='none' stroke='{fg}' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/>"
+    },
+    {
+      "id": "neneteepee", "name": "NeNeTeePee-Stream-Kodi", "flagship": true, "metal": "Bismuth",
+      "light": "#7438a8", "dark": "#cfa6f2",
+      "eyebrow": "Kodi add-on · Usenet streaming",
+      "tagline": "Press play in TMDBHelper, stream straight from Usenet.",
+      "facts": ["nzbdav · NZBGet · StreamNZB", "Hydra2 · Prowlarr", "Kodi 21"],
+      "cta": "Docs", "href": "https://appz4fun.github.io/NeNeTeePee-Stream-Kodi/",
+      "repo": "Appz4Fun/NeNeTeePee-Stream-Kodi", "lang": "Python",
+      "glyph": "<rect x='17' y='19' width='30' height='21' rx='3' fill='none' stroke='{fg}' stroke-width='4.5'/><path d='M29 24.5v10l8.5-5Z' fill='{fg}'/><path d='M25 46h14' stroke='{fg}' stroke-width='4.5' stroke-linecap='round'/>"
+    },
+    {
+      "id": "warmup-rs", "name": "warmup-rs", "metal": "Brass",
+      "light": "#81590a", "dark": "#e2b85f",
+      "tagline": "TMDBHelper cache builder, no Kodi needed",
+      "href": "https://appz4fun.github.io/tmdbhelper/", "repo": "Appz4Fun/tmdbhelper", "lang": "Rust",
+      "glyph": "<path d='M25 20.5v23L44 32Z' fill='{fg}' stroke='{fg}' stroke-width='3' stroke-linejoin='round'/>"
+    },
+    {
+      "id": "zipfast", "name": "zipfast", "metal": "Steel",
+      "light": "#3d5a73", "dark": "#9ab8d1",
+      "tagline": "Fast, universal archive extractor in Rust",
+      "href": "https://github.com/Appz4Fun/zipfast", "repo": "Appz4Fun/zipfast", "lang": "Rust",
+      "glyph": "<path d='M35.5 15 22 34.5h10.5L28.5 49 42 29H31.5Z' fill='{fg}' stroke='{fg}' stroke-width='2' stroke-linejoin='round'/>"
+    },
+    {
+      "id": "fel-dv", "name": "FEL Dolby Vision", "metal": "Patina",
+      "light": "#1d6f60", "dark": "#6cc9b4",
+      "tagline": "1,100+ Dolby Vision Profile 7 FEL discs",
+      "href": "https://appz4fun.github.io/fel-dolby-vision-movies/", "repo": "Appz4Fun/fel-dolby-vision-movies", "lang": "Catalog",
+      "glyph": "<path d='M32 17.5 46 25l-14 7.5L18 25Zm-14 15 14 7.5 14-7.5M18 40l14 7.5L46 40' fill='none' stroke='{fg}' stroke-width='4.2' stroke-linecap='round' stroke-linejoin='round'/>"
+    },
+    {
+      "id": "find-fel", "name": "find-fel-nzbdav", "metal": "Chrome cyan",
+      "light": "#0b6578", "dark": "#6fcbe0",
+      "tagline": "Probe Usenet for Dolby Vision FEL releases",
+      "href": "https://github.com/Appz4Fun/find-fel-nzbdav", "repo": "Appz4Fun/find-fel-nzbdav", "lang": "Python",
+      "glyph": "<circle cx='29' cy='29' r='10' fill='none' stroke='{fg}' stroke-width='5'/><path d='M36.5 36.5 45 45' stroke='{fg}' stroke-width='5.5' stroke-linecap='round'/>"
+    },
+    {
+      "id": "atlas", "name": "Atlas", "metal": "Chromium",
+      "light": "#566810", "dark": "#bfd36a",
+      "tagline": "Self-hosted Usenet indexer and Newznab API",
+      "href": "https://github.com/Appz4Fun/Atlas", "repo": "Appz4Fun/Atlas", "lang": "Rust",
+      "glyph": "<circle cx='32' cy='32' r='13.5' fill='none' stroke='{fg}' stroke-width='4'/><path d='M18.5 32h27M32 18.5c-6.5 7.5-6.5 19.5 0 27m0-27c6.5 7.5 6.5 19.5 0 27' fill='none' stroke='{fg}' stroke-width='3.5'/>"
+    },
+    {
+      "id": "dupe-proxy", "name": "nzbget-dupe-proxy", "metal": "Rhodonite",
+      "light": "#a32d6c", "dark": "#f09ac8",
+      "tagline": "Hands NZBGet healthy dupes from Hydra2",
+      "href": "https://github.com/Appz4Fun/submit_dupes_from_nzbhydra2", "repo": "Appz4Fun/submit_dupes_from_nzbhydra2", "lang": "Python",
+      "glyph": "<rect x='19' y='25' width='17' height='19' rx='2.5' fill='none' stroke='{fg}' stroke-width='4.2'/><path d='M27 20.5h15.5a2 2 0 0 1 2 2V38' fill='none' stroke='{fg}' stroke-width='4.2' stroke-linecap='round'/>"
+    },
+    {
+      "id": "cyclops", "name": "nzbcyclops", "metal": "Indigo",
+      "light": "#4b44b0", "dark": "#aea8f7",
+      "tagline": "Fast async NZB completeness checks",
+      "href": "https://github.com/Appz4Fun/cyclops", "repo": "Appz4Fun/cyclops", "lang": "Python",
+      "glyph": "<path d='M15.5 32S22 21.5 32 21.5 48.5 32 48.5 32 42 42.5 32 42.5 15.5 32 15.5 32Z' fill='none' stroke='{fg}' stroke-width='4.2' stroke-linejoin='round'/><circle cx='32' cy='32' r='5' fill='{fg}'/>"
+    },
+    {
+      "id": "torbox-cleaner", "name": "torbox-cleaner", "metal": "Verdigris",
+      "light": "#256b41", "dark": "#7fd3a0",
+      "tagline": "Bulk-delete items from your TorBox cloud",
+      "href": "https://appz4fun.github.io/torbox-cleaner/", "repo": "Appz4Fun/torbox-cleaner", "lang": "Python",
+      "glyph": "<path d='M19.5 24h25M27.5 24v-4.5h9V24M23.5 24l2 21h13l2-21' fill='none' stroke='{fg}' stroke-width='4.2' stroke-linecap='round' stroke-linejoin='round'/>"
+    },
+    {
+      "id": "atmos-fuse", "name": "m4a-atmos FUSE", "metal": "Cinnabar",
+      "light": "#a3283f", "dark": "#f48ba0",
+      "tagline": "Serve Atmos .m4a files as .mkv over WebDAV",
+      "href": "https://github.com/Appz4Fun/m4a-atmos-to-mp4-vid-FUSE", "repo": "Appz4Fun/m4a-atmos-to-mp4-vid-FUSE", "lang": "Rust",
+      "glyph": "<path d='M21 28v8M27.3 23v18M33.6 18.5v27M39.9 24v16M46 29.5v5' fill='none' stroke='{fg}' stroke-width='4.2' stroke-linecap='round'/>"
+    }
+  ]
+}
