@@ -29,10 +29,10 @@ Most of it is written in Rust, all of it is open source, and every project share
 <p align="center"><a href="https://appz4fun.github.io/Appz4Fun-Kodi-Repo/">Install</a> · <a href="https://github.com/Appz4Fun/Appz4Fun-Kodi-Repo">Source</a> · <a href="https://github.com/Appz4Fun/Appz4Fun-Kodi-Repo/releases">Releases</a></p>
 
 <p align="center">
-  <a href="https://appz4fun.github.io/NeNeTeePee-Stream-Kodi/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/neneteepee-dark.svg"><img src="./assets/cards/neneteepee-light.svg" width="100%" alt="NeNeTeePee-Stream-Kodi: Press play in TMDBHelper, stream straight from Usenet."></picture></a>
+  <a href="https://appz4fun.github.io/Backlot/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/backlot-dark.svg"><img src="./assets/cards/backlot-light.svg" width="100%" alt="Backlot: Press play in TMDBHelper, stream straight from Usenet."></picture></a>
 </p>
 
-<p align="center"><a href="https://appz4fun.github.io/NeNeTeePee-Stream-Kodi/">Docs</a> · <a href="https://github.com/Appz4Fun/NeNeTeePee-Stream-Kodi">Source</a> · <a href="https://github.com/Appz4Fun/NeNeTeePee-Stream-Kodi/releases">Releases</a></p>
+<p align="center"><a href="https://appz4fun.github.io/Backlot/">Docs</a> · <a href="https://github.com/Appz4Fun/Backlot">Source</a> · <a href="https://github.com/Appz4Fun/Backlot/releases">Releases</a></p>
 
 ## More tools
 
@@ -83,7 +83,7 @@ if any color misses AA contrast. `profile/README.md` is the copy for the
 | Appz4Fun (org) | Rust | `#a8400f` | `#f08c5a` |
 | [RustyGet](https://rustyget.xbmc4lyfe.com/) | Rust | `#a8400f` | `#f08c5a` |
 | [Appz4Fun Kodi Repo](https://appz4fun.github.io/Appz4Fun-Kodi-Repo/) | Cobalt | `#2b55b0` | `#8fb2f5` |
-| [NeNeTeePee-Stream-Kodi](https://appz4fun.github.io/NeNeTeePee-Stream-Kodi/) | Bismuth | `#7438a8` | `#cfa6f2` |
+| [Backlot](https://appz4fun.github.io/Backlot/) | Bismuth | `#7438a8` | `#cfa6f2` |
 | [warmup-rs](https://appz4fun.github.io/tmdbhelper/) | Brass | `#81590a` | `#e2b85f` |
 | [zipfast](https://github.com/Appz4Fun/zipfast) | Steel | `#3d5a73` | `#9ab8d1` |
 | [FEL Dolby Vision](https://appz4fun.github.io/fel-dolby-vision-movies/) | Patina | `#1d6f60` | `#6cc9b4` |
