@@ -13,9 +13,9 @@
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"])[data-product="kodi-repo"], :root:not([data-theme="light"]) [data-product="kodi-repo"] { --accent: #8fb2f5; --accent-soft: #2b303c; } }
 :root[data-theme="dark"][data-product="kodi-repo"], :root[data-theme="dark"] [data-product="kodi-repo"] { --accent: #8fb2f5; --accent-soft: #2b303c; }
 
-[data-product="neneteepee"] { --accent: #7438a8; --accent-soft: #eee7f5; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"])[data-product="neneteepee"], :root:not([data-theme="light"]) [data-product="neneteepee"] { --accent: #cfa6f2; --accent-soft: #382e3c; } }
-:root[data-theme="dark"][data-product="neneteepee"], :root[data-theme="dark"] [data-product="neneteepee"] { --accent: #cfa6f2; --accent-soft: #382e3c; }
+[data-product="backlot"] { --accent: #7438a8; --accent-soft: #eee7f5; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"])[data-product="backlot"], :root:not([data-theme="light"]) [data-product="backlot"] { --accent: #cfa6f2; --accent-soft: #382e3c; } }
+:root[data-theme="dark"][data-product="backlot"], :root[data-theme="dark"] [data-product="backlot"] { --accent: #cfa6f2; --accent-soft: #382e3c; }
 
 [data-product="warmup-rs"] { --accent: #81590a; --accent-soft: #f0ebe2; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"])[data-product="warmup-rs"], :root:not([data-theme="light"]) [data-product="warmup-rs"] { --accent: #e2b85f; --accent-soft: #3c321e; } }

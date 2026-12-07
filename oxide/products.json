@@ -29,13 +29,13 @@
       "glyph": "<path d='M19 25.5 32 19l13 6.5v14L32 46l-13-6.5Zm0 0L32 32l13-6.5M32 32v14' fill='none' stroke='{fg}' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/>"
     },
     {
-      "id": "neneteepee", "name": "NeNeTeePee-Stream-Kodi", "flagship": true, "metal": "Bismuth",
+      "id": "backlot", "name": "Backlot", "flagship": true, "metal": "Bismuth",
       "light": "#7438a8", "dark": "#cfa6f2",
       "eyebrow": "Kodi add-on · Usenet streaming",
       "tagline": "Press play in TMDBHelper, stream straight from Usenet.",
       "facts": ["nzbdav · NZBGet · StreamNZB", "Hydra2 · Prowlarr", "Kodi 21"],
-      "cta": "Docs", "href": "https://appz4fun.github.io/NeNeTeePee-Stream-Kodi/",
-      "repo": "Appz4Fun/NeNeTeePee-Stream-Kodi", "lang": "Python",
+      "cta": "Docs", "href": "https://appz4fun.github.io/Backlot/",
+      "repo": "Appz4Fun/Backlot", "lang": "Python",
       "glyph": "<rect x='17' y='19' width='30' height='21' rx='3' fill='none' stroke='{fg}' stroke-width='4.5'/><path d='M29 24.5v10l8.5-5Z' fill='{fg}'/><path d='M25 46h14' stroke='{fg}' stroke-width='4.5' stroke-linecap='round'/>"
     },
     {

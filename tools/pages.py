@@ -106,7 +106,7 @@ def index(data):
 <span class="v">  Indexed</span> Atlas         <span class="m">Newznab API · Rust</span>
 <span class="v">  Checked</span> nzbcyclops    <span class="m">STAT on every article</span>
 <span class="v">   Proved</span> FEL DV        <span class="m">1,100+ Profile 7 discs</span>
-<span class="v"> Streamed</span> NeNeTeePee    <span class="m">Usenet → Kodi</span>
+<span class="v"> Streamed</span> Backlot       <span class="m">Usenet → Kodi</span>
 <span class="w"> Cached</span>   warmup-rs     <span class="m">no Kodi in the loop</span>
 <span class="r">Delivered</span> Kodi Repo     <span class="m">stable · beta</span>"""
     return (head("Appz4Fun", org["tagline"]) + masthead(org, "./") + f"""<main id="main" class="wrap">
