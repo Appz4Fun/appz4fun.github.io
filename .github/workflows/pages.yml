@@ -19,7 +19,9 @@ jobs:
     if: >-
       github.event_name != 'pull_request' ||
       (github.event.pull_request.head.repo.full_name == github.repository &&
-       contains(fromJSON('["MEMBER","OWNER"]'), github.event.pull_request.author_association))
+       contains(fromJSON(vars.APPZ4FUN_MEMBERS || '[]'), github.event.pull_request.user.login) &&
+       contains(fromJSON(vars.APPZ4FUN_MEMBERS || '[]'), github.actor) &&
+       contains(fromJSON(vars.APPZ4FUN_MEMBERS || '[]'), github.triggering_actor))
     runs-on: [self-hosted, home-linux-small]
     timeout-minutes: 10
     steps:
