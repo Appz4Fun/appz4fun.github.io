@@ -1,12 +1,12 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://appz4fun.github.io/assets/wordmark-dark.svg"><img src="https://appz4fun.github.io/assets/wordmark-light.svg" width="420" alt="Appz4Fun"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://appz4fun.xbmc4lyfe.com/assets/wordmark-dark.svg"><img src="https://appz4fun.xbmc4lyfe.com/assets/wordmark-light.svg" width="420" alt="Appz4Fun"></picture>
 </p>
 
 <p align="center"><b>Open-source tools for Usenet, Kodi and home media, mostly in Rust.</b></p>
 
 <p align="center">
-  <a href="https://appz4fun.github.io/"><img alt="Website" src="https://img.shields.io/badge/website-appz4fun.github.io-a8400f?style=flat-square"></a>
-  <a href="https://appz4fun.github.io/design-system.html"><img alt="Design system: Oxide" src="https://img.shields.io/badge/design%20system-Oxide-1d6f60?style=flat-square"></a>
+  <a href="https://appz4fun.xbmc4lyfe.com/"><img alt="Website" src="https://img.shields.io/badge/website-appz4fun.xbmc4lyfe.com-a8400f?style=flat-square"></a>
+  <a href="https://appz4fun.xbmc4lyfe.com/design-system.html"><img alt="Design system: Oxide" src="https://img.shields.io/badge/design%20system-Oxide-1d6f60?style=flat-square"></a>
   <a href="https://github.com/Appz4Fun"><img alt="GitHub org" src="https://img.shields.io/badge/github-Appz4Fun-3d5a73?style=flat-square&logo=github"></a>
 </p>
 
@@ -17,19 +17,19 @@ Most of it is written in Rust, all of it is open source, and every project share
 ## Flagship projects
 
 <p align="center">
-  <a href="https://rustyget.xbmc4lyfe.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://appz4fun.github.io/assets/cards/rustyget-dark.svg"><img src="https://appz4fun.github.io/assets/cards/rustyget-light.svg" width="100%" alt="RustyGet: Every copy of a release, working as one download."></picture></a>
+  <a href="https://rustyget.xbmc4lyfe.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://appz4fun.xbmc4lyfe.com/assets/cards/rustyget-dark.svg"><img src="https://appz4fun.xbmc4lyfe.com/assets/cards/rustyget-light.svg" width="100%" alt="RustyGet: Every copy of a release, working as one download."></picture></a>
 </p>
 
 <p align="center"><a href="https://rustyget.xbmc4lyfe.com/">Docs</a> · <a href="https://github.com/Appz4Fun/RustyGet">Source</a> · <a href="https://github.com/Appz4Fun/RustyGet/releases">Releases</a></p>
 
 <p align="center">
-  <a href="https://appz4fun.github.io/Appz4Fun-Kodi-Repo/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://appz4fun.github.io/assets/cards/kodi-repo-dark.svg"><img src="https://appz4fun.github.io/assets/cards/kodi-repo-light.svg" width="100%" alt="Appz4Fun Kodi Repo: Install one zip and every add-on keeps itself updated."></picture></a>
+  <a href="https://appz4fun.github.io/Appz4Fun-Kodi-Repo/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://appz4fun.xbmc4lyfe.com/assets/cards/kodi-repo-dark.svg"><img src="https://appz4fun.xbmc4lyfe.com/assets/cards/kodi-repo-light.svg" width="100%" alt="Appz4Fun Kodi Repo: Install one zip and every add-on keeps itself updated."></picture></a>
 </p>
 
 <p align="center"><a href="https://appz4fun.github.io/Appz4Fun-Kodi-Repo/">Install</a> · <a href="https://github.com/Appz4Fun/Appz4Fun-Kodi-Repo">Source</a> · <a href="https://github.com/Appz4Fun/Appz4Fun-Kodi-Repo/releases">Releases</a></p>
 
 <p align="center">
-  <a href="https://appz4fun.github.io/Backlot/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://appz4fun.github.io/assets/cards/backlot-dark.svg"><img src="https://appz4fun.github.io/assets/cards/backlot-light.svg" width="100%" alt="Backlot: Press play in TMDBHelper, stream straight from Usenet."></picture></a>
+  <a href="https://appz4fun.github.io/Backlot/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://appz4fun.xbmc4lyfe.com/assets/cards/backlot-dark.svg"><img src="https://appz4fun.xbmc4lyfe.com/assets/cards/backlot-light.svg" width="100%" alt="Backlot: Press play in TMDBHelper, stream straight from Usenet."></picture></a>
 </p>
 
 <p align="center"><a href="https://appz4fun.github.io/Backlot/">Docs</a> · <a href="https://github.com/Appz4Fun/Backlot">Source</a> · <a href="https://github.com/Appz4Fun/Backlot/releases">Releases</a></p>
@@ -37,32 +37,32 @@ Most of it is written in Rust, all of it is open source, and every project share
 ## More tools
 
 <p align="center">
-  <a href="https://appz4fun.github.io/tmdbhelper/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://appz4fun.github.io/assets/cards/warmup-rs-dark.svg"><img src="https://appz4fun.github.io/assets/cards/warmup-rs-light.svg" width="49%" alt="warmup-rs: TMDBHelper cache builder, no Kodi needed"></picture></a>
-  <a href="https://github.com/Appz4Fun/zipfast"><picture><source media="(prefers-color-scheme: dark)" srcset="https://appz4fun.github.io/assets/cards/zipfast-dark.svg"><img src="https://appz4fun.github.io/assets/cards/zipfast-light.svg" width="49%" alt="zipfast: Fast, universal archive extractor in Rust"></picture></a>
+  <a href="https://appz4fun.github.io/tmdbhelper/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://appz4fun.xbmc4lyfe.com/assets/cards/warmup-rs-dark.svg"><img src="https://appz4fun.xbmc4lyfe.com/assets/cards/warmup-rs-light.svg" width="49%" alt="warmup-rs: TMDBHelper cache builder, no Kodi needed"></picture></a>
+  <a href="https://github.com/Appz4Fun/zipfast"><picture><source media="(prefers-color-scheme: dark)" srcset="https://appz4fun.xbmc4lyfe.com/assets/cards/zipfast-dark.svg"><img src="https://appz4fun.xbmc4lyfe.com/assets/cards/zipfast-light.svg" width="49%" alt="zipfast: Fast, universal archive extractor in Rust"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://appz4fun.github.io/fel-dolby-vision-movies/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://appz4fun.github.io/assets/cards/fel-dv-dark.svg"><img src="https://appz4fun.github.io/assets/cards/fel-dv-light.svg" width="49%" alt="FEL Dolby Vision: 1,100+ Dolby Vision Profile 7 FEL discs"></picture></a>
-  <a href="https://github.com/Appz4Fun/find-fel-nzbdav"><picture><source media="(prefers-color-scheme: dark)" srcset="https://appz4fun.github.io/assets/cards/find-fel-dark.svg"><img src="https://appz4fun.github.io/assets/cards/find-fel-light.svg" width="49%" alt="find-fel-nzbdav: Probe Usenet for Dolby Vision FEL releases"></picture></a>
+  <a href="https://appz4fun.github.io/fel-dolby-vision-movies/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://appz4fun.xbmc4lyfe.com/assets/cards/fel-dv-dark.svg"><img src="https://appz4fun.xbmc4lyfe.com/assets/cards/fel-dv-light.svg" width="49%" alt="FEL Dolby Vision: 1,100+ Dolby Vision Profile 7 FEL discs"></picture></a>
+  <a href="https://github.com/Appz4Fun/find-fel-nzbdav"><picture><source media="(prefers-color-scheme: dark)" srcset="https://appz4fun.xbmc4lyfe.com/assets/cards/find-fel-dark.svg"><img src="https://appz4fun.xbmc4lyfe.com/assets/cards/find-fel-light.svg" width="49%" alt="find-fel-nzbdav: Probe Usenet for Dolby Vision FEL releases"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Appz4Fun/Atlas"><picture><source media="(prefers-color-scheme: dark)" srcset="https://appz4fun.github.io/assets/cards/atlas-dark.svg"><img src="https://appz4fun.github.io/assets/cards/atlas-light.svg" width="49%" alt="Atlas: Self-hosted Usenet indexer and Newznab API"></picture></a>
-  <a href="https://github.com/Appz4Fun/submit_dupes_from_nzbhydra2"><picture><source media="(prefers-color-scheme: dark)" srcset="https://appz4fun.github.io/assets/cards/dupe-proxy-dark.svg"><img src="https://appz4fun.github.io/assets/cards/dupe-proxy-light.svg" width="49%" alt="nzbget-dupe-proxy: Hands NZBGet healthy dupes from Hydra2"></picture></a>
+  <a href="https://github.com/Appz4Fun/Atlas"><picture><source media="(prefers-color-scheme: dark)" srcset="https://appz4fun.xbmc4lyfe.com/assets/cards/atlas-dark.svg"><img src="https://appz4fun.xbmc4lyfe.com/assets/cards/atlas-light.svg" width="49%" alt="Atlas: Self-hosted Usenet indexer and Newznab API"></picture></a>
+  <a href="https://github.com/Appz4Fun/submit_dupes_from_nzbhydra2"><picture><source media="(prefers-color-scheme: dark)" srcset="https://appz4fun.xbmc4lyfe.com/assets/cards/dupe-proxy-dark.svg"><img src="https://appz4fun.xbmc4lyfe.com/assets/cards/dupe-proxy-light.svg" width="49%" alt="nzbget-dupe-proxy: Hands NZBGet healthy dupes from Hydra2"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Appz4Fun/cyclops"><picture><source media="(prefers-color-scheme: dark)" srcset="https://appz4fun.github.io/assets/cards/cyclops-dark.svg"><img src="https://appz4fun.github.io/assets/cards/cyclops-light.svg" width="49%" alt="nzbcyclops: Fast async NZB completeness checks"></picture></a>
-  <a href="https://appz4fun.github.io/torbox-cleaner/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://appz4fun.github.io/assets/cards/torbox-cleaner-dark.svg"><img src="https://appz4fun.github.io/assets/cards/torbox-cleaner-light.svg" width="49%" alt="torbox-cleaner: Bulk-delete items from your TorBox cloud"></picture></a>
+  <a href="https://github.com/Appz4Fun/cyclops"><picture><source media="(prefers-color-scheme: dark)" srcset="https://appz4fun.xbmc4lyfe.com/assets/cards/cyclops-dark.svg"><img src="https://appz4fun.xbmc4lyfe.com/assets/cards/cyclops-light.svg" width="49%" alt="nzbcyclops: Fast async NZB completeness checks"></picture></a>
+  <a href="https://appz4fun.github.io/torbox-cleaner/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://appz4fun.xbmc4lyfe.com/assets/cards/torbox-cleaner-dark.svg"><img src="https://appz4fun.xbmc4lyfe.com/assets/cards/torbox-cleaner-light.svg" width="49%" alt="torbox-cleaner: Bulk-delete items from your TorBox cloud"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Appz4Fun/m4a-atmos-to-mp4-vid-FUSE"><picture><source media="(prefers-color-scheme: dark)" srcset="https://appz4fun.github.io/assets/cards/atmos-fuse-dark.svg"><img src="https://appz4fun.github.io/assets/cards/atmos-fuse-light.svg" width="49%" alt="m4a-atmos FUSE: Serve Atmos .m4a files as .mkv over WebDAV"></picture></a>
+  <a href="https://github.com/Appz4Fun/m4a-atmos-to-mp4-vid-FUSE"><picture><source media="(prefers-color-scheme: dark)" srcset="https://appz4fun.xbmc4lyfe.com/assets/cards/atmos-fuse-dark.svg"><img src="https://appz4fun.xbmc4lyfe.com/assets/cards/atmos-fuse-light.svg" width="49%" alt="m4a-atmos FUSE: Serve Atmos .m4a files as .mkv over WebDAV"></picture></a>
 </p>
 
 ## Design system
 
-Every Appz4Fun site, README and interface uses **[Oxide](https://appz4fun.github.io/design-system.html)**: warm paper and
+Every Appz4Fun site, README and interface uses **[Oxide](https://appz4fun.xbmc4lyfe.com/design-system.html)**: warm paper and
 cast-iron ink, one accent per screen, monospace labels, and a hexagon mark for every product. Each
 product has its own metal accent, and every text color passes WCAG AA in light and dark themes.
 

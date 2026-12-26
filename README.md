@@ -5,8 +5,8 @@
 <p align="center"><b>Open-source tools for Usenet, Kodi and home media, mostly in Rust.</b></p>
 
 <p align="center">
-  <a href="https://appz4fun.github.io/"><img alt="Website" src="https://img.shields.io/badge/website-appz4fun.github.io-a8400f?style=flat-square"></a>
-  <a href="https://appz4fun.github.io/design-system.html"><img alt="Design system: Oxide" src="https://img.shields.io/badge/design%20system-Oxide-1d6f60?style=flat-square"></a>
+  <a href="https://appz4fun.xbmc4lyfe.com/"><img alt="Website" src="https://img.shields.io/badge/website-appz4fun.xbmc4lyfe.com-a8400f?style=flat-square"></a>
+  <a href="https://appz4fun.xbmc4lyfe.com/design-system.html"><img alt="Design system: Oxide" src="https://img.shields.io/badge/design%20system-Oxide-1d6f60?style=flat-square"></a>
   <a href="https://github.com/Appz4Fun"><img alt="GitHub org" src="https://img.shields.io/badge/github-Appz4Fun-3d5a73?style=flat-square&logo=github"></a>
 </p>
 
@@ -62,14 +62,14 @@ Most of it is written in Rust, all of it is open source, and every project share
 
 ## Design system
 
-Every Appz4Fun site, README and interface uses **[Oxide](https://appz4fun.github.io/design-system.html)**: warm paper and
+Every Appz4Fun site, README and interface uses **[Oxide](https://appz4fun.xbmc4lyfe.com/design-system.html)**: warm paper and
 cast-iron ink, one accent per screen, monospace labels, and a hexagon mark for every product. Each
 product has its own metal accent, and every text color passes WCAG AA in light and dark themes.
 
 Use it on a product site:
 
 ```html
-<link rel="stylesheet" href="https://appz4fun.github.io/oxide/oxide.css">
+<link rel="stylesheet" href="https://appz4fun.xbmc4lyfe.com/oxide/oxide.css">
 <html data-product="zipfast">  <!-- picks up the product's accent -->
 ```
 

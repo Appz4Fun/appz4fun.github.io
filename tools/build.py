@@ -22,7 +22,7 @@ from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = "https://appz4fun.github.io"
+SITE = "https://appz4fun.xbmc4lyfe.com"
 
 THEMES = {
     "light": {"paper": "#f7f4ef", "surface": "#ffffff", "sunken": "#f0eae2", "ink": "#1c1916",
@@ -212,7 +212,7 @@ def readme(data, base, profile):
         f'<p align="center"><b>{escape(org["tagline"])}</b></p>',
         "",
         '<p align="center">',
-        f'  <a href="{SITE}/"><img alt="Website" src="https://img.shields.io/badge/website-appz4fun.github.io-a8400f?style=flat-square"></a>',
+        f'  <a href="{SITE}/"><img alt="Website" src="https://img.shields.io/badge/website-appz4fun.xbmc4lyfe.com-a8400f?style=flat-square"></a>',
         f'  <a href="{SITE}/design-system.html"><img alt="Design system: Oxide" src="https://img.shields.io/badge/design%20system-Oxide-1d6f60?style=flat-square"></a>',
         '  <a href="https://github.com/Appz4Fun"><img alt="GitHub org" src="https://img.shields.io/badge/github-Appz4Fun-3d5a73?style=flat-square&logo=github"></a>',
         "</p>",
