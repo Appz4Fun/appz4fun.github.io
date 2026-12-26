@@ -13,7 +13,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = "https://appz4fun.github.io"
+SITE = "https://appz4fun.xbmc4lyfe.com"
 START, END = "<!-- oxide:start -->", "<!-- oxide:end -->"
 
 

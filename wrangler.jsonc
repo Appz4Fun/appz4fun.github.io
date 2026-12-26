@@ -1,0 +1,11 @@
+{
+  "name": "appz4fun-oxide",
+  "compatibility_date": "2026-05-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "appz4fun.xbmc4lyfe.com", "custom_domain": true }],
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "none"
+  }
+}

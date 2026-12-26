@@ -1,6 +1,6 @@
 # AGENTS.md
 
-This repo is the Appz4Fun org site (https://appz4fun.github.io/) and the source of **Oxide**, the design
+This repo is the Appz4Fun org site (https://appz4fun.xbmc4lyfe.com/) and the source of **Oxide**, the design
 system every Appz4Fun project uses. Its README is the org's product index.
 
 ## How it is built
@@ -16,7 +16,7 @@ system every Appz4Fun project uses. Its README is the org's product index.
 
 ## Rules
 
-- Run `python3 tools/build.py` after any change and commit the regenerated files with it. The Pages
+- Run `python3 tools/build.py` after any change and commit the regenerated files with it. The Cloudflare
   workflow rebuilds on push, fails if a product accent misses WCAG AA (4.5:1 on paper, surface, its soft
   tint and as button text) in either theme, and fails if the committed output is stale.
 - A new product's accent must be a distinct metal hue that passes the contrast check. Its glyph must fit the
